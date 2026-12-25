@@ -25,8 +25,10 @@ tks-tools-updates/
 │   └── version.json    Transition Console（トラジコン）
 ├── pitatelo/
 │   └── version.json    ピタテロ
-└── clippittari/
-    └── version.json    クリップピッタリさせるだけ
+├── clippittari/
+│   └── version.json    クリップピッタリさせるだけ
+└── clippittari-en/
+    └── version.json    Clip Pittari（クリップピッタリさせるだけの英語版）
 ```
 
 将来、文字起こしするだけ等の新ツールが加わると、対応するディレクトリ + `version.json` をここに追加します。
